@@ -1,0 +1,121 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.6 Chrome/140.0.7339.249 Electron/38.8.0 Safari/537.36" version="29.3.6">
+  <diagram name="Página-1" id="Lj2mJB6-uLb0RO2x-Fj_">
+    <mxGraphModel dx="690" dy="593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Start UpdateMonitor" vertex="1">
+          <mxGeometry height="54" width="206" x="144" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Create WindowsServiceManager" vertex="1">
+          <mxGeometry height="78" width="260" x="117" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-3" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Log: start updates" vertex="1">
+          <mxGeometry height="54" width="191" x="151" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-4" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Kill processes named psample" vertex="1">
+          <mxGeometry height="78" width="260" x="117" y="356" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Create backup folder" vertex="1">
+          <mxGeometry height="54" width="212" x="141" y="484" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-6" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="FileManager.UpdateFiles" vertex="1">
+          <mxGeometry height="54" width="235" x="129" y="588" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-7" parent="1" style="rhombus;strokeWidth=2;whiteSpace=wrap;" value="Errors?" vertex="1">
+          <mxGeometry height="102" width="102" x="196" y="692" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-8" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Rollback from backup" vertex="1">
+          <mxGeometry height="54" width="215" x="20" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Clean backup" vertex="1">
+          <mxGeometry height="54" width="156" x="49" y="972" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-10" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="End" vertex="1">
+          <mxGeometry height="54" width="86" x="84" y="1076" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-11" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Delete backup" vertex="1">
+          <mxGeometry height="54" width="163" x="285" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-12" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="Delete update folder" vertex="1">
+          <mxGeometry height="54" width="210" x="261" y="972" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-13" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="ReleaseUpdateMonitorTask" vertex="1">
+          <mxGeometry height="54" width="251" x="241" y="1076" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-14" parent="1" style="whiteSpace=wrap;strokeWidth=2;" value="End" vertex="1">
+          <mxGeometry height="54" width="86" x="323" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-15" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-1" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-16" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-2" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-17" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-3" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-18" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-4" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-19" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-20" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-6" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-21" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-7" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-8" value="Yes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="127" y="831" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-22" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-8" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-23" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-9" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-24" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-7" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.87;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-11" value="No">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="366" y="831" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-25" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-11" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-26" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-12" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UEdniYt9Rw_QCPZPrPA7-27" edge="1" parent="1" source="UEdniYt9Rw_QCPZPrPA7-13" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="UEdniYt9Rw_QCPZPrPA7-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
